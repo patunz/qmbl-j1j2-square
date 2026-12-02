@@ -30,9 +30,10 @@ N_up(A) to N/2 - N_up(A), so for N/2 even the prefactor is invariant under the s
 | `J1J2/square_64_P_0.48` | -0.503501(15) | -0.503507(15) | -0.503504(11) | -0.5034(4), extrapolated tensor-product state |
 | `J1J2/square_64_P_0.52` | -0.494337(20) | -0.494335(23) | -0.494336(15) | -0.4941, extrapolated tensor-product state |
 
-Both are `verified: true`. The status of every score is `warn`: the Hill tail index of the local energy is
-between 1.84 and 1.96 (below 2, so the error bar may be underestimated) and the split R-hat is 1.011 to 1.014;
-the other gates pass. On the 4 x 4 lattice at J2 = 0.48 the same model passes `ed-gate` with a relative error
+Both are `verified: true` and every score is `qualified: true` with status `warn`: the Hill tail index of the
+local energy is between 1.65 and 1.96 (below 2, so the error bars may be underestimated), the split R-hat is
+1.011 to 1.014, and seed 2 at J2 = 0.48 also has a `modes` warning (0.8 % of the chains at a higher log|psi|).
+The other gates pass. On the 4 x 4 lattice at J2 = 0.48 the same model passes `ed-gate` with a relative error
 of 4e-5.
 
 ## Training
