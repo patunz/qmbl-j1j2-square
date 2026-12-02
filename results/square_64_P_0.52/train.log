@@ -1,0 +1,19 @@
+J1J2/square_64_P_0.52: N=64 parameters=164400 per-site divisor=256.0
+Automatic SR implementation choice: NTK (n_parameters=164400, n_samples=4096)
+full it     0  E/site -0.493705 +- 9.2e-05  var 2.92e-05  rhat 1.134  acc 0.19  43s
+full it    25  E/site -0.494128 +- 6.7e-05  var 2.00e-05  rhat 1.115  acc 0.14  371s
+full it    50  E/site -0.494176 +- 8.0e-05  var 2.60e-05  rhat 1.132  acc 0.14  682s
+full it    75  E/site -0.494195 +- 6.8e-05  var 1.81e-05  rhat 1.109  acc 0.14  993s
+full it   100  E/site -0.494072 +- 8.2e-05  var 2.69e-05  rhat 1.127  acc 0.14  1304s
+full it   125  E/site -0.494328 +- 6.6e-05  var 1.75e-05  rhat 1.121  acc 0.14  1616s
+full it   150  E/site -0.494328 +- 6.3e-05  var 1.58e-05  rhat 1.122  acc 0.14  1927s
+full it   175  E/site -0.494187 +- 6.1e-05  var 1.48e-05  rhat 1.121  acc 0.14  2238s
+full it   200  E/site -0.494290 +- 5.8e-05  var 1.37e-05  rhat 1.121  acc 0.14  2549s
+full it   225  E/site -0.494324 +- 6.4e-05  var 1.67e-05  rhat 1.127  acc 0.14  2860s
+full it   250  E/site -0.494206 +- 7.2e-05  var 2.12e-05  rhat 1.118  acc 0.14  3171s
+full it   275  E/site -0.494323 +- 7.4e-05  var 2.21e-05  rhat 1.125  acc 0.14  3482s
+full it   300  E/site -0.494302 +- 5.3e-05  var 1.16e-05  rhat 1.110  acc 0.14  3794s
+full it   325  E/site -0.494137 +- 1.1e-04  var 4.81e-05  rhat 1.122  acc 0.14  4105s
+full it   350  E/site -0.494355 +- 6.0e-05  var 1.44e-05  rhat 1.122  acc 0.14  4416s
+full it   375  E/site -0.494277 +- 6.1e-05  var 1.65e-05  rhat 1.116  acc 0.14  4727s
+{"instance": "J1J2/square_64_P_0.52", "energy_per_site": -0.49436990521703256, "sigma_per_site": 1.9322348337147168e-05, "variance": 2.4071215172240235e-05, "rhat": 1.0085454606081343, "samples": 65536, "parameters": 164400}
