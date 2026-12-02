@@ -1,0 +1,128 @@
+{
+ "instance_id": "J1J2/square_64_P_0.48",
+ "state": "/workspace/tri/sq64_048/params.msgpack",
+ "sampler": "PT exchange J1+J2 bonds, 256 chains x 16 replicas",
+ "energy_total": -128.89612804532894,
+ "sigma_total": 0.0038914802593575074,
+ "energy_per_site": -0.5035005001770662,
+ "sigma_per_site": 1.5201094763115263e-05,
+ "variance_total": 0.9419400363688912,
+ "v_score": 0.003628469587501881,
+ "einf": 0.0,
+ "dof": 64,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0136"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 66087, tail 62183, IAT 0.99"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.66, halves z -0.87, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 1.88 (sqrt-n 1.88, 0.1% 2.01); below 2: variance infinite, sigma unreliable"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9948, chain min 0.9844, last/first 1.02, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0026943877773447,
+  "e_rhat_bulk": 1.0001468039013701,
+  "e_rhat_folded": 1.0026943877773447,
+  "logabs_rhat": 1.0136164345227978,
+  "logabs_rhat_bulk": 1.0136164345227978,
+  "logabs_rhat_folded": 1.0041425291180721,
+  "ess_bulk": 66087.11001697567,
+  "ess_tail": 62182.50380630267,
+  "ess_raw": 66432.92838124899,
+  "iat": 0.9864987378532879,
+  "tau_netket": -0.00675063107335605,
+  "sigma": 0.0038914802593575074,
+  "sigma_iat": 0.0037654763995320175,
+  "sigma_blocking": 0.0037960046340540783,
+  "sigma_chain_means": 0.0038914802593575074,
+  "sigma_ratio_max_min": 1.0334629264549766,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.663464963650802,
+  "halves_z": -0.8695744972692244,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 1.8761537340784538,
+  "alpha_sqrt_n": 1.8761537340784538,
+  "alpha_0p1pct": 2.0091665054581758,
+  "trim_1e-4_shift_iid_sigma": 0.7398951240752523,
+  "acceptance_mean": 0.9948272705078125,
+  "acceptance_chain_min": 0.984375,
+  "acceptance_last_over_first": 1.015267175572519,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.5524058620373615
+ },
+ "n_chains": 256,
+ "n_steps": 256,
+ "n_samples": 65536,
+ "imag_max": 23.357356599931713,
+ "wall_s": 478.0704207129311,
+ "device": "cuda:0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "4607dfb9ccf2",
+ "seed": 1,
+ "n_burn": 4096,
+ "qmbl_record": {
+  "energy_per_site": -0.5034,
+  "bound_type": "extrapolated",
+  "method": "cluster update"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.5034,
+   "bound_type": "extrapolated",
+   "method": "cluster update"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "0cc62c5633ea43f9",
+ "stop": "budget",
+ "kernel_checks": [],
+ "local_energy": "netket generic",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.5035005001770662,
+ "scorer": "qrec_verify.score v1.10.1",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "state_spec": "/workspace/tri/gcnn_sq.py:build_model",
+ "state_framework": "flax"
+}
