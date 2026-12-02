@@ -1,0 +1,124 @@
+{
+  "model": "J1J2",
+  "lattice": "square",
+  "n_sites": 64,
+  "boundary": "P",
+  "params": {
+    "J2": 0.48
+  },
+  "instance_id": "J1J2/square_64_P_0.48",
+  "rows": [
+    {
+      "energy": -128.8704,
+      "sigma": 0.1024,
+      "energy_variance": null,
+      "dof": 64,
+      "einf": 0,
+      "v_score": null,
+      "method": "cluster update",
+      "ansatz": "TPS",
+      "method_detail": "energy sampled by VMC; extrapolated: χ → ∞ (contraction dimension Dc, quadratic in 1/Dc²)",
+      "method_as_published": "TPS (D = 9) on the L x L torus, contraction dimension extrapolated",
+      "family": "tensor network",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "zero-variance or bond-dimension extrapolation; not an upper bound (assigned during source reading)",
+      "reference": "Wang, Gu, Verstraete & Wen, Tensor-product state approach to spin-1/2 square J1-J2 antiferromagnetic Heisenberg model: Evidence for deconfined quantum criticality, arXiv:1112.3331v4 (2016), Table I (printed in the arXiv version only: the published Phys. Rev. B 94, 075143 (2016) has no table and shows L = 8 and 16 only as plotted points)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-10-07",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-07",
+        "method": "source text of arXiv:1112.3331 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.5034(4)",
+        "note": "Table I, row J2 = 0.48, column L=8 | Energy per site in S.S units; the table's own L = 4 and L = 6 ED columns equal QMBL's exact rows. The finite-size values are extrapolated linearly in 1/Dc^2 (text), so they are not upper bounds.",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "Wang, Gu, Verstraete & Wen, Tensor-product state approach to spin-1/2 square J1-J2 antiferromagnetic Heisenberg model: Evidence for deconfined quantum criticality, arXiv:1112.3331v4 (2016), Table I (printed in the arXiv version only: the published Phys. Rev. B 94, 075143 (2016) has no table and shows L = 8 and 16 only as plotted points)",
+          "location": "Table I",
+          "version_read": "arXiv:1112.3331v4 PDF and the published Phys. Rev. B 94, 075143 (2016) PDF (sources/journal/prb94-075143.pdf, sha256 97a2d901), every page extracted and rendered",
+          "checked_on": "2026-10-15",
+          "reason": "Table I, the source of this number, is printed in arXiv:1112.3331v3 and v4 only; the published version has no table (ruling 2026-10-15, RULES.md 8: the journal version is the source of record, so the number is cited to the arXiv version that prints it).",
+          "source_entry": "JP7-j1j2-heisenberg (ambiguous, Table I arXiv-only); ruling 2026-10-15",
+          "from": "Wang, Gu, Verstraete & Wen, Tensor-product state approach to spin-1/2 square J1-J2 antiferromagnetic Heisenberg model: Evidence for deconfined quantum criticality, Phys. Rev. B 94, 075143 (2016), arXiv:1112.3331"
+        },
+        {
+          "field": "peer_reviewed",
+          "to": false,
+          "location": "Table I",
+          "version_read": "arXiv:1112.3331v4 PDF and the published Phys. Rev. B 94, 075143 (2016) PDF (sources/journal/prb94-075143.pdf, sha256 97a2d901), every page extracted and rendered",
+          "checked_on": "2026-10-15",
+          "reason": "The number is printed only in the arXiv version; the refereed version does not carry it (RULES.md 8.1: peer_reviewed follows the venue that printed the number; ruling 2026-10-15).",
+          "source_entry": "JP7-j1j2-heisenberg (ambiguous, Table I arXiv-only); ruling 2026-10-15",
+          "from": true
+        }
+      ],
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 9,
+        "iterations": null,
+        "reported_as": "method string: \"TPS (D = 9) on the L x L torus, contraction dimension extrapolated\"",
+        "source": "the row's published method string (scripts/method_names.mjs, 2026-09-17)",
+        "scope": "row",
+        "confidence": "high",
+        "note": "Only the numbers the method string states; nothing else about this run's cost is recorded."
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the J1J2-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 77,
+      "found": 0,
+      "note": "140 citing works, 140 on arXiv, 139 fetched; 77 read in full, 62 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the J1J2-square instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 101,
+      "found": 1,
+      "note": "210 citing works, 210 on arXiv, 209 fetched; 101 read in full, 108 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:1112.3331."
+    }
+  ],
+  "url": "https://qmbl.org/i/J1J2/square_64_P_0.48/",
+  "per_site_divisor": 256,
+  "per_site_label": "E/N (S.S)",
+  "best": {
+    "exact": null,
+    "variational": null,
+    "projected": null,
+    "extrapolated": {
+      "energy": -128.8704,
+      "sigma": 0.1024,
+      "method": "cluster update",
+      "ansatz": "TPS",
+      "method_detail": "energy sampled by VMC; extrapolated: χ → ∞ (contraction dimension Dc, quadratic in 1/Dc²)",
+      "reference": "Wang, Gu, Verstraete & Wen, Tensor-product state approach to spin-1/2 square J1-J2 antiferromagnetic Heisenberg model: Evidence for deconfined quantum criticality, arXiv:1112.3331v4 (2016), Table I (printed in the arXiv version only: the published Phys. Rev. B 94, 075143 (2016) has no table and shows L = 8 and 16 only as plotted points)",
+      "bound_type": "extrapolated",
+      "energy_per_site": -0.5034
+    },
+    "approximate": null,
+    "below_exact": []
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": -128.8704,
+    "sigma": 0.1024,
+    "method": "cluster update",
+    "ansatz": "TPS",
+    "method_detail": "energy sampled by VMC; extrapolated: χ → ∞ (contraction dimension Dc, quadratic in 1/Dc²)",
+    "reference": "Wang, Gu, Verstraete & Wen, Tensor-product state approach to spin-1/2 square J1-J2 antiferromagnetic Heisenberg model: Evidence for deconfined quantum criticality, arXiv:1112.3331v4 (2016), Table I (printed in the arXiv version only: the published Phys. Rev. B 94, 075143 (2016) has no table and shows L = 8 and 16 only as plotted points)",
+    "bound_type": "extrapolated",
+    "energy_per_site": -0.5034
+  },
+  "no_record_reason": null
+}
