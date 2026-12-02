@@ -1,0 +1,13 @@
+{
+ "small": "j1j2:4x4:0.48",
+ "ed_total": -34.0501946923909,
+ "state_total": -34.04874939537279,
+ "sigma_total": 0.0,
+ "how": "full sum over the sector",
+ "delta_total": 0.0014452970181153546,
+ "delta_per_site": 2.2582765908052416e-05,
+ "rel": 4.244607207600874e-05,
+ "rtol": 0.001,
+ "pass": true,
+ "framework": "flax"
+}
