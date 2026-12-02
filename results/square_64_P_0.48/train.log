@@ -1,0 +1,35 @@
+J1J2/square_64_P_0.48: N=64 parameters=164400 per-site divisor=256.0
+Automatic SR implementation choice: NTK (n_parameters=164400, n_samples=4096)
+full it     0  E/site -0.277723 +- 1.3e-03  var 7.31e-03  rhat 1.114  acc 0.99  45s
+full it    25  E/site -0.501348 +- 1.5e-04  var 8.84e-05  rhat 1.125  acc 0.17  356s
+full it    50  E/site -0.502448 +- 1.2e-04  var 6.10e-05  rhat 1.117  acc 0.16  667s
+full it    75  E/site -0.502888 +- 1.3e-04  var 6.77e-05  rhat 1.119  acc 0.15  978s
+full it   100  E/site -0.502761 +- 1.1e-04  var 4.64e-05  rhat 1.130  acc 0.15  1290s
+full it   125  E/site -0.503090 +- 1.5e-04  var 8.50e-05  rhat 1.125  acc 0.15  1601s
+full it   150  E/site -0.503178 +- 1.3e-04  var 5.98e-05  rhat 1.123  acc 0.14  1912s
+full it   175  E/site -0.503157 +- 1.1e-04  var 4.70e-05  rhat 1.135  acc 0.15  2223s
+full it   200  E/site -0.503130 +- 8.7e-05  var 2.66e-05  rhat 1.123  acc 0.15  2535s
+full it   225  E/site -0.503346 +- 7.2e-05  var 2.16e-05  rhat 1.110  acc 0.15  2846s
+full it   250  E/site -0.503250 +- 9.6e-05  var 3.82e-05  rhat 1.122  acc 0.15  3157s
+full it   275  E/site -0.503304 +- 8.1e-05  var 2.69e-05  rhat 1.120  acc 0.14  3468s
+full it   300  E/site -0.503425 +- 6.8e-05  var 1.86e-05  rhat 1.117  acc 0.14  3780s
+full it   325  E/site -0.503347 +- 6.5e-05  var 1.70e-05  rhat 1.116  acc 0.15  4091s
+full it   350  E/site -0.503421 +- 7.5e-05  var 2.12e-05  rhat 1.135  acc 0.15  4402s
+full it   375  E/site -0.503284 +- 6.8e-05  var 1.75e-05  rhat 1.127  acc 0.14  4713s
+full it   400  E/site -0.503412 +- 6.4e-05  var 1.60e-05  rhat 1.129  acc 0.15  5024s
+full it   425  E/site -0.503383 +- 7.9e-05  var 2.51e-05  rhat 1.119  acc 0.15  5335s
+full it   450  E/site -0.503540 +- 7.1e-05  var 2.05e-05  rhat 1.122  acc 0.15  5646s
+full it   475  E/site -0.503470 +- 6.0e-05  var 1.39e-05  rhat 1.124  acc 0.15  5957s
+full it   500  E/site -0.503582 +- 6.9e-05  var 1.84e-05  rhat 1.124  acc 0.15  6269s
+full it   525  E/site -0.503559 +- 5.5e-05  var 1.22e-05  rhat 1.124  acc 0.15  6580s
+full it   550  E/site -0.503441 +- 7.0e-05  var 1.80e-05  rhat 1.157  acc 0.15  6891s
+full it   575  E/site -0.503459 +- 9.4e-05  var 3.61e-05  rhat 1.120  acc 0.15  7202s
+full it   600  E/site -0.503320 +- 5.4e-05  var 1.26e-05  rhat 1.106  acc 0.14  7513s
+full it   625  E/site -0.503500 +- 7.7e-05  var 2.44e-05  rhat 1.119  acc 0.15  7824s
+full it   650  E/site -0.503574 +- 5.1e-05  var 1.06e-05  rhat 1.111  acc 0.14  8136s
+full it   675  E/site -0.503537 +- 4.9e-05  var 9.96e-06  rhat 1.116  acc 0.15  8447s
+full it   700  E/site -0.503505 +- 5.5e-05  var 1.21e-05  rhat 1.128  acc 0.14  8758s
+full it   725  E/site -0.503406 +- 6.1e-05  var 1.54e-05  rhat 1.121  acc 0.14  9070s
+full it   750  E/site -0.503428 +- 5.6e-05  var 1.30e-05  rhat 1.119  acc 0.15  9381s
+full it   775  E/site -0.503570 +- 5.9e-05  var 1.38e-05  rhat 1.115  acc 0.15  9692s
+{"instance": "J1J2/square_64_P_0.48", "energy_per_site": -0.503484805962286, "sigma_per_site": 1.3523664572444883e-05, "variance": 1.2423855169328837e-05, "rhat": 1.0077653128367672, "samples": 65536, "parameters": 164400}
