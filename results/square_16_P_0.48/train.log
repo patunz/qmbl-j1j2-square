@@ -1,0 +1,21 @@
+j1j2:4x4:0.48: N=16 parameters=41136 per-site divisor=64.0
+Automatic SR implementation choice: NTK (n_parameters=41136, n_samples=2048)
+full it     0  E/site -0.318419 +- 3.7e-03  var 2.66e-02  rhat 1.120  acc 0.97  21s
+full it    25  E/site -0.531439 +- 2.5e-04  var 1.35e-04  rhat 1.113  acc 0.20  39s
+full it    50  E/site -0.531763 +- 1.6e-04  var 5.32e-05  rhat 1.116  acc 0.19  65s
+full it    75  E/site -0.531825 +- 2.0e-04  var 7.99e-05  rhat 1.118  acc 0.20  109s
+full it   100  E/site -0.531973 +- 5.4e-05  var 5.65e-06  rhat 1.118  acc 0.19  154s
+full it   125  E/site -0.532026 +- 9.6e-06  var 1.90e-07  rhat 1.118  acc 0.19  198s
+full it   150  E/site -0.532033 +- 1.7e-05  var 5.66e-07  rhat 1.116  acc 0.19  242s
+full it   175  E/site -0.532011 +- 8.6e-06  var 1.49e-07  rhat 1.118  acc 0.20  287s
+full it   200  E/site -0.532029 +- 1.2e-05  var 3.01e-07  rhat 1.118  acc 0.19  341s
+full it   225  E/site -0.532025 +- 1.1e-05  var 2.36e-07  rhat 1.119  acc 0.19  385s
+full it   250  E/site -0.532022 +- 8.3e-06  var 1.41e-07  rhat 1.117  acc 0.19  429s
+full it   275  E/site -0.532038 +- 1.5e-05  var 4.67e-07  rhat 1.118  acc 0.19  474s
+E1202 08:46:51.660584    1978 gpu_hlo_schedule.cc:815] The byte size of input/output arguments (69798461456) exceeds the base limit (68075860787). This indicates an error in the calculation!
+E1202 08:46:52.522436    2014 gpu_hlo_schedule.cc:815] The byte size of input/output arguments (72008335360) exceeds the base limit (68075860787). This indicates an error in the calculation!
+E1202 08:46:52.837819    2014 gpu_hlo_schedule.cc:815] The byte size of input/output arguments (69793218560) exceeds the base limit (68075860787). This indicates an error in the calculation!
+E1202 08:46:52.883326    2014 gpu_hlo_schedule.cc:815] The byte size of input/output arguments (69793218560) exceeds the base limit (68075860787). This indicates an error in the calculation!
+E1202 08:46:53.490378    2014 gpu_hlo_schedule.cc:815] The byte size of input/output arguments (69793218704) exceeds the base limit (68075860787). This indicates an error in the calculation!
+E1202 08:46:53.682272    2014 gpu_hlo_schedule.cc:815] The byte size of input/output arguments (106887905448) exceeds the base limit (68075860787). This indicates an error in the calculation!
+E1202 08:46:54.683578    2014 gpu_hlo_schedule.cc:815] The byte size of input/output arguments (69793218560) exceeds the base limit (68075860787). This indicates an error in the calculation!
