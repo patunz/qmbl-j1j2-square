@@ -1,0 +1,120 @@
+{
+ "instance_id": "J1J2/square_144_P_0.52",
+ "state": "/workspace/tri/sq144_052/params.msgpack",
+ "sampler": "PT exchange J1+J2 bonds, 256 chains x 16 replicas",
+ "energy_total": -282.9334749101839,
+ "sigma_total": 0.014373555493989798,
+ "energy_per_site": -0.4912039494968471,
+ "sigma_per_site": 2.4954089399287844e-05,
+ "variance_total": 13.473153307058002,
+ "v_score": 0.02423611902276632,
+ "einf": 0.0,
+ "dof": 144,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0146"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 65069, tail 63021, IAT 1.00"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.08"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +1.36, halves z -0.24, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.72 (sqrt-n 2.72, 0.1% 3.60)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9961, chain min 0.9961, last/first 1.02, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.023 at +1.23, weight 0.275"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0013644787701539,
+  "e_rhat_bulk": 0.9998480011732744,
+  "e_rhat_folded": 1.0013644787701539,
+  "logabs_rhat": 1.0145734177942303,
+  "logabs_rhat_bulk": 1.0145734177942303,
+  "logabs_rhat_folded": 1.0032540826326926,
+  "ess_bulk": 65069.260243961,
+  "ess_tail": 63020.76350211645,
+  "ess_raw": 65213.998839116015,
+  "iat": 1.0049376079770598,
+  "tau_netket": 0.0024688039885298885,
+  "sigma": 0.014373555493989798,
+  "sigma_iat": 0.014373555493989798,
+  "sigma_blocking": 0.014295587522417164,
+  "sigma_chain_means": 0.013341390238234989,
+  "sigma_ratio_max_min": 1.0773656446085158,
+  "blocking_out_of_levels": false,
+  "geweke_z": 1.358796503011899,
+  "halves_z": -0.23551020310312418,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.7170056275562784,
+  "alpha_sqrt_n": 2.7170056275562784,
+  "alpha_0p1pct": 3.5986109491176856,
+  "trim_1e-4_shift_iid_sigma": 0.2994733627868845,
+  "acceptance_mean": 0.99609375,
+  "acceptance_chain_min": 0.99609375,
+  "acceptance_last_over_first": 1.0158730158730158,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0234375,
+  "high_chain_delta_logabs": 1.2313794998802692,
+  "mode_weight": 0.2750894461451795,
+  "logabs_chain_median_spread": 2.867397606479642
+ },
+ "n_chains": 256,
+ "n_steps": 256,
+ "n_samples": 65536,
+ "imag_max": 33.21763981846049,
+ "wall_s": 1656.3871894869953,
+ "device": "cuda:0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "ab3c79ff1c6b",
+ "seed": 2,
+ "n_burn": 4096,
+ "qmbl_record": {
+  "energy_per_site": -0.492,
+  "bound_type": "extrapolated",
+  "method": "cluster update"
+ },
+ "state_hash": "469916666dd27da6",
+ "stop": "budget",
+ "kernel_checks": [],
+ "local_energy": "netket generic",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.4912039494968471,
+ "scorer": "qrec_verify.score v1.10.1",
+ "verifier": "op-verify 1 (qrec_verify v1.10.1)",
+ "state_spec": "/workspace/tri/gcnn_sq_l4.py:build_model",
+ "state_framework": "flax"
+}
