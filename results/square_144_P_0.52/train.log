@@ -1,0 +1,9 @@
+J1J2/square_144_P_0.52: N=144 parameters=222368 per-site divisor=576.0
+Automatic SR implementation choice: NTK (n_parameters=222368, n_samples=2048)
+full it     0  E/site -0.490045 +- 1.7e-04  var 5.63e-05  rhat 1.225  acc 0.23  54s
+full it    25  E/site -0.490488 +- 1.4e-04  var 4.10e-05  rhat 1.225  acc 0.14  577s
+full it    50  E/site -0.490818 +- 1.5e-04  var 4.48e-05  rhat 1.225  acc 0.14  1078s
+full it    75  E/site -0.490984 +- 1.5e-04  var 4.29e-05  rhat 1.225  acc 0.14  1579s
+full it   100  E/site -0.491241 +- 1.7e-04  var 5.14e-05  rhat 1.225  acc 0.14  2080s
+full it   125  E/site -0.491297 +- 1.4e-04  var 4.22e-05  rhat 1.225  acc 0.14  2580s
+{"instance": "J1J2/square_144_P_0.52", "energy_per_site": -0.49120333066110317, "sigma_per_site": 3.3067642112776626e-05, "variance": 3.9146193794509155e-05, "rhat": 1.0143156200054382, "samples": 32768, "parameters": 222368}
